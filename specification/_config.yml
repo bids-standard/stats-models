@@ -72,9 +72,10 @@ sphinx:
       bids-matlab: ['https://bids-matlab.readthedocs.io/en/main', null]
     html_extra_path:
       - schema
+    html_theme_options:
+      logo:
+        image_light: bids_black.png
+        image_dark: bids_white.png
     suppress_warnings:
       - etoc.toctree
       - myst.domains
-    # Default to light mode until we update things to look good in dark
-    html_context:
-      default_mode: light
