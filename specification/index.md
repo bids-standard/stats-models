@@ -21,7 +21,6 @@ as well as encouraging the development of *standardized and automated* statistic
 
 ````{grid-item-card}
 :shadow: md
-:class-header: bg-light
 
 ```{card-header}
 **📖 Learn more**
@@ -36,7 +35,6 @@ as well as encouraging the development of *standardized and automated* statistic
 
 ````{grid-item-card}
 :shadow: md
-:class-header: bg-light
 
 ```{card-header}
 **🚀 Get started**
@@ -49,7 +47,21 @@ as well as encouraging the development of *standardized and automated* statistic
 
 `````
 
-## Acknowledments
+## How to cite
 
-BIDS Stats Models is supported by by NIH award R01MH109682, 
+If you use the BIDS Stats Models specification in your work, please cite the
+archived specification release on Zenodo via the concept DOI
+[10.5281/zenodo.8412173](https://doi.org/10.5281/zenodo.8412173) (which always
+resolves to the latest archived version), or cite the specific version DOI for
+the release you used.
+
+Full citation metadata (authors, version, and license) is maintained in
+[`CITATION.cff`](https://github.com/bids-standard/stats-models/blob/main/CITATION.cff)
+and can also be exported in APA or BibTeX format using the **Cite this
+repository** button on the
+[GitHub repository](https://github.com/bids-standard/stats-models).
+
+## Acknowledgments
+
+BIDS Stats Models is supported by NIH award R01MH109682,
 and is part of the [Brain Imaging Data Standard (BIDS)](https://bids.neuroimaging.io/index.html) community.

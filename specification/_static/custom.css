@@ -1,5 +1,14 @@
 img.light-border {
-  border-color: #cccccc;
+  border-color: var(--pst-color-border);
   border-width: 1px;
   border-style: solid;
+}
+
+.bd-content .sd-card .sd-card-header {
+  background-color: var(--pst-color-surface);
+  color: var(--pst-color-text-base);
+}
+
+html[data-theme="dark"] .bd-content img:not(.only-dark, .dark-light, .light-border) {
+  padding: 0.5rem;
 }

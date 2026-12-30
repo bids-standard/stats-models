@@ -65,5 +65,14 @@ We recommend using the [uv] tool to ensure reproducible builds.
 Note that this will start a long-running web-server that will occupy your terminal. 
 `Ctrl-C` quits.
 
+## How to cite
+
+If you use the BIDS Stats Models specification in your work, please cite the
+Zenodo archive via the concept DOI
+[10.5281/zenodo.8412173](https://doi.org/10.5281/zenodo.8412173) (which always
+resolves to the latest archived version), or the version-specific DOI for the
+release you used. Full citation metadata is maintained in
+[`CITATION.cff`](CITATION.cff) and available via GitHub's **Cite this
+repository** button.
 
 [uv]: https://docs.astral.sh/uv/
